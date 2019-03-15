@@ -1,5 +1,3 @@
-## Web transaction usage example
-
 The usage example shown in this section is a demonstration of how to initiate and complete a web based transaction.
 
 After creating the Paynow object, optionally set the result and return URLs. The return URL can be set at later stages, for example, you might want to do this if you want to pass data to the return url ( the merchantReference of the transaction as shown below).
