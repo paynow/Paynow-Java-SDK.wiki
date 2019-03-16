@@ -42,9 +42,3 @@ To see a full code demo of how to use the SDK, see this [example](https://github
 - [Initiate a web transaction](https://github.com/paynow/Paynow-Java-SDK/wiki/Web-based-transaction)
 - [Initiate a mobile transaction](https://github.com/paynow/Paynow-Java-SDK/wiki/Mobile-based-transaction)
 - [Poll your transaction to check for the payment status](https://github.com/paynow/Paynow-Java-SDK/wiki/Checking-transaction-status)
-
-## Using the SDK with Spring Boot
-A Spring Boot SDK which makes use of this Java SDK has been developed by the community. View the project [here](https://github.com/tzifudzi/SpringBoot-Java-SDK) if you would like to use it in your project.
-
-## Contributions
-Pull requests and new issues are very welcome. If you identify an issue with the SDK please raise it in the [issues](https://github.com/paynow/Paynow-Java-SDK/issues) section. If you have solved any issues or have suggestions to improve the SDK, please create a pull request.
