@@ -2,6 +2,13 @@
 
 The usage example shown in this section is a demonstration of how to initiate and complete a mobile based transaction.
 
+
+As shown below, create an instance of `Paynow` associated with the integration ID and integration key as supplied by Paynow. The Paynow object you create can be used for multiple transactions.
+
+```java
+Paynow paynow = new Paynow("INTEGRATION_ID", "INTEGRATION_KEY");
+```
+
 If you want to send an express (mobile) checkout request instead, when creating a payment you make a call to a `createPayment(...)` method that requires both the merchantReference and email address of the user making the payment. These two arguments are required for a mobile based transaction otherwise an exception will be thrown when submitting the payment. 
 
 ```java
