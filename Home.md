@@ -4,6 +4,8 @@
 
 This repository contains the official Paynow SDK for use with Java.
 
+> Note: We have just released a new version of our Java SDK, 1.1.0 which represents a major refactor of the code, with the goal of making this SDK easier to use. Some package structures and object names have been changed and you may need to update your code if you were previously using version 1.0.0. See the Wiki section for details on how to use the newer version SDK.
+
 ## Prerequisites
 
 In order to make use of this project, the following prerequisites must be met for it to work.
