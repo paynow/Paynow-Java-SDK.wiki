@@ -1,4 +1,4 @@
-Each Paynow integration needs its own ID and Integration Key to identify and secure all server to server messaging. 
+Each Paynow integration needs its own ID and Integration Key to identify and secure all server to server messaging. This section describes how to set up your developer account. See [this page](https://developers.paynow.co.zw/docs/integration_generation.html) on the Paynow website for more details on how to get your integration key and ID.
 
 In order to get your Paynow ID and Key follow these steps:
 * Register on Paynow and follow the email validation steps.
