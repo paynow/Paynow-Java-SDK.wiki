@@ -6,7 +6,9 @@ As shown below, create an instance of `Paynow` associated with the integration I
 Paynow paynow = new Paynow("<INTEGRATION_ID>", "<INTEGRATION_KEY>");
 ```
 
-After creating the `Paynow` object, optionally set the result and return URLs. The return URL can be set at later stages, for example, you might want to do this if you want to pass data to the return url ( the merchantReference of the transaction as shown below).
+After creating the `Paynow` object, optionally set the result and return URLs. 
+Result URL is the URL on the merchant website where Paynow will post transaction results to.
+Return URL is the URL on the merchant website the customer will be returned to after the transaction has been processed. If you do not specify a result and return URL, you will have to [poll for the status of your transaction](https://github.com/paynow/Paynow-Java-SDK/wiki/Checking-transaction-status) to check if the transaction is paid.
 
 ```java
 paynow.setResultUrl("http://example.com/gateways/paynow/update");
@@ -27,7 +29,7 @@ payment.addToCart("Bananas", 2.5);
 payment.addToCart("Apples", 1.0);
 ```
 
-Once you're done building up your cart and you're finally ready to submit the payment to Paynow, initiate the transaction by submitting it to Paynow. This is done by calling the `submitWebTransaction(Payment payment)` method using the `Paynow` object you created, passing the `Payment` object you created earlier as an argument. You can also optionally set the description of the cart which will be shown to the user at the Paynow website, otherwise a default description will be used. 
+Once you're done building up your cart and you're finally ready to submit the payment request, initiate the transaction by submitting it to Paynow. This is done by calling the `submitWebTransaction(Payment payment)` method on the `Paynow` object you created, passing the `Payment` object you created earlier as an argument. You can also optionally set the description of the cart which will be shown to the user at the Paynow website, otherwise a default description will be used. 
 
 ```java
 payment.setCartDescription("Some custom description");//this is optional
@@ -36,7 +38,7 @@ payment.setCartDescription("Some custom description");//this is optional
 WebInitResponse response = paynow.submitWebTransaction(payment);
 ```
 
-The send method will return an instance of the `WebInitResponse` class. The `WebInitResponse` object returned will contain parsed information about the response from Paynow like whether the transaction initiation request was successful or not. 
+The method will return an instance of the `WebInitResponse` class. The `WebInitResponse` object returned will contain parsed information about the response from Paynow. Among this information will be the redirect URL, and you should redirect the user to this URL on the Paynow website so that they can make the payment and then return to your website or application at the return URL you would have specified.
 
 If the request was successful, you should consider saving the poll URL sent from Paynow in your database so that you can use it later to check if the transaction has been paid. To tell if the request was successful, check the success status of the transaction by calling the `isRequestSuccess()` method.
 
@@ -47,5 +49,8 @@ if (response.isRequestSuccess()) {
     
     // Get the poll URL of the transaction
     String pollUrl = response.getPollUrl();
+} else {
+    // Ahhhhhhhhhhhhhhh
+    // *freak out*
 }
 ```
