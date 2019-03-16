@@ -34,7 +34,7 @@ dependencies {
 ```
 
 ## Get Started
-To see a full code demo of how to use the SDK, see this [example](https://github.com/paynow/Paynow-Java-SDK/wiki/Setting-up-your-developer-account). Otherwise, for a more in depth explanation on various usages of this SDK, have a look at the pages below.
+To see a full code demo of how to use the SDK, see this [example](https://github.com/paynow/Paynow-Java-SDK/wiki/Full-usage-example). Otherwise, for a more in depth explanation on various usages of this SDK, have a look at the pages below.
 
 - [Initiate a web transaction](https://github.com/paynow/Paynow-Java-SDK/wiki/Web-based-transaction)
 - [Initiate a mobile transaction](https://github.com/paynow/Paynow-Java-SDK/wiki/Mobile-based-transaction)
