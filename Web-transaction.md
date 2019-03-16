@@ -1,5 +1,12 @@
 The usage example shown in this section is a demonstration of how to initiate and complete a web based transaction.
 
+
+As shown below, create an instance of `Paynow` associated with the integration ID and integration key as supplied by Paynow. The Paynow object you create can be used for multiple transactions.
+
+```java
+Paynow paynow = new Paynow("INTEGRATION_ID", "INTEGRATION_KEY");
+```
+
 After creating the Paynow object, optionally set the result and return URLs. The return URL can be set at later stages, for example, you might want to do this if you want to pass data to the return url ( the merchantReference of the transaction as shown below).
 
 ```java
