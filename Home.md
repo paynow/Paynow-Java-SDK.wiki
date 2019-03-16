@@ -1,1 +1,47 @@
-Welcome to the Paynow-Java-SDK wiki!
+# Java SDK for Zimbabwe's leading payment gateway, Paynow
+
+![paynow](https://user-images.githubusercontent.com/9304071/54472720-c0d06600-47d5-11e9-8995-23276d3acc28.png)
+
+This repository contains the official Paynow SDK for use with Java.
+
+## Prerequisites
+
+In order to make use of this project, the following prerequisites must be met for it to work.
+
+1. [Setup your developer account](https://github.com/paynow/Paynow-Java-SDK/wiki/Setup-developer-account) to obtain a integration ID and key
+2. In your project, make use of Java JDK 7 or higher
+
+## Import the latest release into your project
+To use the Java Paynow SDK, you need to add the latest release of this project as a dependency.
+
+#### Gradle
+```gradle
+repositories {
+	mavenCentral()
+}
+dependencies {
+	compile group: ‘zw.co.paynow’, name: ‘java-sdk’, version: ‘1.0.0’
+}
+```
+
+#### Maven
+```xml
+<dependency>
+    <groupId>zw.co.paynow</groupId>
+    <artifactId>java-sdk</artifactId>
+    <version>1.0.0</version>
+</dependency>
+```
+
+## Get Started
+To see a full code demo of how to use the SDK, see this [example](https://github.com/paypal/PayPal-Java-SDK/wiki/Making-First-Call). Otherwise, for a more in depth explanation on various usages of this SDK, have a look at the pages below.
+
+- [Initiate a web transaction](https://github.com/paypal/PayPal-Java-SDK/wiki/Making-First-Call)
+- [Initiate a mobile transaction](rest-api-sample)
+- [Poll your transaction to check for the payment status](rest-api-sample)
+
+## Using the SDK with Spring Boot
+A Spring Boot SDK which makes use of this Java SDK has been developed by the community. View the project [here](https://github.com/tzifudzi/SpringBoot-Java-SDK) if you would like to use it in your project.
+
+## Contributions
+Pull requests and new issues are very welcome. If you identify an issue with the SDK please raise it in the [issues](rest-api-sample) section. If you have solved any issues or have suggestions to improve the SDK, please create a pull request.
