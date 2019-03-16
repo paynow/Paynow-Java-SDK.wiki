@@ -1,7 +1,8 @@
+A mobile transaction is a transaction made using mobile money i.e. Using EcoCash, TeleCash, or OneMoney.
+
 > Note: Mobile based transactions currently only work for Ecocash with Econet numbers
 
 The usage example shown in this section is a demonstration of how to initiate and complete a mobile based transaction.
-
 
 As shown below, create an instance of `Paynow` associated with the integration ID and integration key as supplied by Paynow. The Paynow object you create can be used for multiple transactions.
 
