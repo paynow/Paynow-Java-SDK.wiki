@@ -1,3 +1,5 @@
+The usage example shown in this section is a demonstration of how to initiate a mobile based transaction.
+
 A mobile transaction is a transaction made using mobile money i.e. Using EcoCash, TeleCash, or OneMoney.
 
 > Note: Mobile based transactions currently only work for Ecocash with Econet numbers
