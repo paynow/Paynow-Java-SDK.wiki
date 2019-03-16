@@ -36,9 +36,9 @@ dependencies {
 ## Get Started
 To see a full code demo of how to use the SDK, see this [example](https://github.com/paypal/PayPal-Java-SDK/wiki/Making-First-Call). Otherwise, for a more in depth explanation on various usages of this SDK, have a look at the pages below.
 
-- [Initiate a web transaction](https://github.com/paypal/PayPal-Java-SDK/wiki/Making-First-Call)
-- [Initiate a mobile transaction](rest-api-sample)
-- [Poll your transaction to check for the payment status](rest-api-sample)
+- [Initiate a web transaction](https://github.com/paynow/Paynow-Java-SDK/wiki/Web-transaction)
+- [Initiate a mobile transaction](https://github.com/paynow/Paynow-Java-SDK/wiki/Mobile-transaction)
+- [Poll your transaction to check for the payment status](https://github.com/paynow/Paynow-Java-SDK/wiki/Checking-transaction-status)
 
 ## Using the SDK with Spring Boot
 A Spring Boot SDK which makes use of this Java SDK has been developed by the community. View the project [here](https://github.com/tzifudzi/SpringBoot-Java-SDK) if you would like to use it in your project.
