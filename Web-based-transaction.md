@@ -1,5 +1,6 @@
-The usage example shown in this section is a demonstration of how to initiate and complete a web based transaction.
+The usage example shown in this section is a demonstration of how to initiate a web based transaction.
 
+A web based transaction is a transaction made over the web, via the Paynow website. Many forms of payments are accepted including ZIPIT, VPayments, MasterCard and VISA.
 
 As shown below, create an instance of `Paynow` associated with the integration ID and integration key as supplied by Paynow. The Paynow object you create can be used for multiple transactions.
 
